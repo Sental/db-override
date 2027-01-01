@@ -25,7 +25,7 @@
         }
     },
     "require-dev": {
-        "magento/magento-coding-standard": "^41",
+        "magento/magento-coding-standard": "^42",
         "phpstan/phpstan": "^2.1",
         "bitexpert/phpstan-magento": "^0.44",
         "phpstan/extension-installer": "^1.4"
