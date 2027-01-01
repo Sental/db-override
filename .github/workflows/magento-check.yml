@@ -16,7 +16,7 @@ concurrency:
 jobs:
   matrix:
     name: Version matrix
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions: {}
     outputs:
@@ -28,7 +28,7 @@ jobs:
   check:
     name: "Magento ${{ matrix.magento }} @ PHP ${{ matrix.php }}"
     needs: matrix
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 60
     permissions:
       contents: read
@@ -115,7 +115,7 @@ jobs:
     name: Result
     if: ${{ always() }}
     needs: [matrix, check]
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions: {}
     steps:
